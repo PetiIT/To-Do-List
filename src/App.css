@@ -1,0 +1,171 @@
+.app{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+}
+
+.card{
+  width: 100%;
+  max-width: 600px;
+  background: rgba(255,255,255,0.88);
+  border: 1px solid white;
+  border-radius:30px;
+}
+
+.main-title{
+  margin: 0 0 24px 0;
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  color:black;
+}
+
+.input-row{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.input-row button{
+  border:none;
+  padding: 15px 20px;
+  border-radius: 14px;
+  background: linear-gradient(135deg,#6366f1, #8b5cf6 );
+  color:white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.input-row input{
+  flex:1;
+  padding: 16px 16px;
+  border: 1px solid grey;
+  border-radius: 14px;
+  background-color: white;
+  font-size:16px;
+  color: black;
+ 
+}
+
+.input-row input:focus{
+  border-color: black;
+}
+
+.input-row button:hover{
+  transform: translateY(-1px);
+  opacity: 0.96;
+}
+
+.task-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15x;
+  padding: 14px 16px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.task-left{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+
+.task-left input[type="checkbox"]{
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.task-left input[type="text"] {
+  width: 100%;
+  max-width: 260px;
+  padding: 10px 14px;
+  border: 1px solid #dbe3ee;
+  border-radius: 12px;
+  background: white;
+  font-size: 15px;
+  color: black;
+  outline: none;
+}
+
+.task-left input[type="text"]:focus {
+  border-color: #8b5cf6;
+}
+
+.task-item:hover{
+  transform: translateY(-2px);
+  background: white;
+}
+
+.completed-task{
+  text-decoration: line-through;
+  color: grey;
+}
+
+.task-right{
+  display: flex;
+  gap: 8px;
+}
+
+.task-right button {
+  border: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.delete-btn{
+  background: #fee2e2;
+  color: red;
+}
+
+.edit-btn{
+  background: #dbeafe;
+  color: blue;
+}
+
+.save-btn{
+  background: #dcfce7;
+  color: green;
+}
+
+.divider{
+  border: none;
+  height: 1px;
+  background: #e2e8f0;
+  margin:4px 0 20px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 14px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #475569;
+}
+
+
+
